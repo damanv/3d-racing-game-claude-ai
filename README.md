@@ -36,9 +36,7 @@ Race five rivals over 3 km of highway. Save your nitro for the straights and cro
 | M | Sound on or off |
 | Enter | Start the race |
 
-## Build it yourself
-
-The prompts used to make this game are a free PDF on the [project page](https://dvtechedu.com/projects/claude-ai-to-build-a-3d-racing-game-75kj75). Paste them into Claude one at a time, in order, in the same chat.
+## Tip
 
 If the game feels slow, open `index.html` in a text editor and change `128` to `64` in both `WebGLCubeRenderTarget(128,RTO)` calls.
 
